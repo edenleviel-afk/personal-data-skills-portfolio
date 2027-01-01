@@ -1,0 +1,5 @@
+﻿education_id,kind,name_he,name_en,years,status,expected_end
+ai_course,course,קורס בניית סוכני AI ואוטומציות בשילוב מודלי שפה (LLM),Course: building AI agents and LLM-based automations,2026,in_progress,2027-01-04
+naya,course,"תוכנית Business Data Analyst (SQL, Power BI, Visualization), NAYA College","Business Data Analyst Program (SQL, Power BI, Visualization), NAYA College",2022,completed,
+ba,degree,"B.A. במנהל עסקים, מימון וחשבונאות, המרכז האקדמי פרס (ממוצע 86)","B.A. Business Administration, Finance & Accounting, Peres Academic Center (avg. 86)",2009–2012,completed,
+license,license,רישיונות סוכן ביטוח פנסיוני ואלמנטרי,Pension and general insurance agent licenses,,completed,

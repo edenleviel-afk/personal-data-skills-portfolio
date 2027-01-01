@@ -1,0 +1,41 @@
+﻿skill_id,parent_id,name_he,name_en,category,declared
+excel,,Excel,Excel,data,
+excel_calc,excel,נוסחאות וכלי חישוב ובקרה,"Formulas, calculation and control tools",data,advanced
+excel_sim,excel,סימולציות ותרחישי What-if,Simulations and what-if scenarios,data,advanced
+excel_pivot,excel,Power Pivot,Power Pivot,data,advanced
+powerquery,,Power Query,Power Query,data,
+pq_etl,powerquery,"ניקוי, מיזוג ועיבוד נתונים (ETL)","Cleaning, merging and shaping (ETL)",data,advanced
+pq_m,powerquery,שפת M,M language,data,advanced
+powerbi,,Power BI,Power BI,data,
+pbi_model,powerbi,מידול נתונים,Data modeling,data,listed
+pbi_dax,powerbi,DAX,DAX,data,listed
+pbi_dash,powerbi,דשבורדים ודוחות,Dashboards and reports,data,listed
+pbi_adopt,powerbi,הפצה והטמעה אצל משתמשים,Distribution and user adoption,data,listed
+viz,,ויזואליזציה של נתונים,Data visualization,data,listed
+sql,,SQL,SQL,data,basic
+databricks,,Databricks,Databricks,data,basic
+pyspark,,PySpark,PySpark,data,exposure
+powerautomate,,Power Automate,Power Automate,automation,
+pa_cloud,powerautomate,תהליכי ענן,Cloud flows,automation,listed
+pa_pbi,powerautomate,חיבור ל-Power BI,Connecting to Power BI,automation,listed
+pa_desktop,powerautomate,Power Automate Desktop (RPA),Power Automate Desktop (RPA),automation,listed
+vba,,VBA,VBA,automation,basic
+n8n,,n8n,n8n,automation,learning
+python,,Python,Python,automation,learning
+llm,,כלי AI ומודלי שפה,AI tools and language models,ai,
+llm_extract,llm,חילוץ נתונים מטקסט חופשי,Extracting data from free text,ai,learning
+llm_prompt,llm,כתיבת הוראות למודל,Writing model instructions,ai,learning
+llm_control,llm,כללים ואישור אנושי סביב המודל,Rules and human approval around the model,ai,learning
+ai_code,llm,פיתוח בעזרת Claude Code,Building with Claude Code,ai,learning
+ai_agents,llm,בניית סוכני AI,Building AI agents,ai,learning
+process,,ניתוח ושיפור תהליכים,Process analysis & improvement,business,listed
+requirements,,אפיון דרישות עסקיות,Business requirements,business,listed
+kpi,,הגדרת KPI ומדדים,KPI definition,business,listed
+reporting,,דיווח להנהלה,Management reporting,business,listed
+compensation,,מודלי תגמול וסימולציות,Compensation models & simulations,business,listed
+controls,,בקרה ואיכות נתונים,Data controls & quality,business,listed
+stakeholders,,עבודה מול ממשקים,Stakeholder management,business,listed
+finance,,"פיננסים, ביטוח ופנסיה","Finance, insurance & pensions",domain,listed
+sap,,SAP,SAP,domain,listed
+crm,,Salesforce ו-CRM,Salesforce & CRM,domain,listed
+leadership,,הובלת צוות,Team leadership,domain,listed

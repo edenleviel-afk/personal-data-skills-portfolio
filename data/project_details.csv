@@ -1,0 +1,61 @@
+﻿project_id,kind,position,text_he,text_en
+w_overtime,step,1,בניית מודל נתונים ב-Power Pivot.,Build a data model in Power Pivot.
+w_overtime,step,2,נוסחאות DAX לממוצעים לפי מנהל.,DAX formulas for averages by manager.
+w_overtime,step,3,בחינת המגמה לאורך זמן.,Look at the trend over time.
+w_overtime,step,4,איתור החריגים.,Find the outliers.
+w_overtime,step,5,"הצגת הממצאים בגרפים, כדי שאפשר יהיה להבין אותם ולהחליט מהר.","Present the findings in charts, so they can be understood and acted on quickly."
+w_survey,step,1,חיבור בין ציוני הסקרים לכמות הקריאות.,Match survey scores with the number of calls.
+w_survey,step,2,בדיקת הקורלציה בכלל הנתונים.,Check the correlation across all the data.
+w_survey,step,3,השוואה בין האזורים.,Compare the areas.
+w_survey,step,4,זיהוי האזורים שבהם הציון גבוה למרות גידול בתקלות.,Identify areas with a high score despite more faults.
+w_survey,step,5,"הצגת הממצאים בגרפים, כדי שאפשר יהיה להבין אותם ולהחליט מהר.","Present the findings in charts, so they can be understood and acted on quickly."
+w_comp,step,1,איסוף הנתונים והגדרת החלופות לבחינה.,Collect the data and define the alternatives.
+w_comp,step,2,סימולציה של כל חלופה והשוואה בין תרחישים.,Simulate each alternative and compare scenarios.
+w_comp,step,3,בחינת ההשפעה על התקציב ועל הביצועים לפי תפקיד.,Assess the effect on budget and performance by role.
+w_comp,step,4,מעקב אחרי ההטמעה וניתוח אפקטיביות.,Monitor after rollout and analyze effectiveness.
+w_data,step,1,קליטת הנתונים דרך תהליך אוטומטי במקום הזנה חופשית.,Take data in through an automated flow instead of free entry.
+w_data,step,2,בקרות קלט שעוצרות ערכים שגויים.,Input controls that stop wrong values.
+w_data,step,3,עיבוד ב-Power Query ושמירת הקישור למקור.,Process in Power Query and keep the link to the source.
+w_bi,step,1,מידול הנתונים ובניית מדדים ב-DAX.,Model the data and build measures in DAX.
+w_bi,step,2,"דשבורדים עם גרפים למעקב אחר KPI, ביצועים ומגמות.","Dashboards with charts that track KPIs, performance and trends."
+w_bi,step,3,הפצה אוטומטית של הדוחות.,Automatic report distribution.
+w_bi,step,4,"ניתוח השימוש, איתור פערים וסגירתם.","Analyze usage, find gaps and close them."
+w_mail,step,1,זיהוי הצורך: אנשי השטח לא תמיד יכולים לפתוח דשבורד.,Identify the need: field staff cannot always open a dashboard.
+w_mail,step,2,Power Automate מתחבר ל-Power BI ולוקח ממנו את הנתונים.,Power Automate connects to Power BI and takes the data from it.
+w_mail,step,3,הנתונים נשלחים במייל כקובץ Excel.,The data is emailed as an Excel file.
+w_pdf,step,1,זיהוי אוטומטי של קובץ חדש.,Detect a new file automatically.
+w_pdf,step,2,פיצול הקובץ למסמכים נפרדים.,Split the file into separate documents.
+w_pdf,step,3,שליחת כל מסמך במייל נפרד.,Send each document in its own email.
+w_pdf,step,4,"הפרדה של קבצים שנכשלו לבדיקה ידנית, בלי לעצור את התהליך.","Set failed files aside for manual review, without stopping the process."
+w_pdf,check,1,בבדיקות התגלה קובץ שעובד רק בחלקו ובכל זאת סומן כהושלם. נוספו ניסיון חוזר ובקרה שמאשרת קובץ רק אחרי שכולו עובד.,"Testing found a file that was only partly processed but still marked as complete. Retries were added, and a control that approves a file only after all of it is processed."
+w_pdf,open,1,מעבר מאב טיפוס להפעלה שוטפת.,Moving from a prototype to regular use.
+grants,step,1,מנהל הצוות כותב בקשה בשפה חופשית בצ'אט.,A team manager writes a request in free text.
+grants,step,2,"מודל השפה מחלץ רק שם, תאריכים ונימוק.","The language model only extracts name, dates and justification."
+grants,step,3,קוד בודק שישה כללי זכאות מול טבלאות הנתונים.,Code checks six eligibility rules against the data tables.
+grants,step,4,בקשה תקינה נרשמת במסלול מהיר. בקשה חריגה דורשת נימוק ומסומנת לאישור מנהל אזור.,A valid request goes to a fast track. An exception needs a justification and is marked for regional approval.
+grants,step,5,פעם בחודש נבנה קובץ Excel לכל אזור ונשלח במייל.,Once a month an Excel file is built for each region and emailed.
+grants,check,1,"32 בדיקות לוגיקה, כולל מקרי גבול: בדיוק 14 ימים, רצף שבור, כפילות ותאריך עתידי.","32 logic tests, including edge cases: exactly 14 days, a broken sequence, duplicates and future dates."
+grants,check,2,שיחות מלאות עם מודל פעיל ומייל אמיתי.,Full conversations with a live model and real email.
+grants,check,3,"הרצה ידנית של הדוח החודשי, עם שלושה מיילים וקובצי Excel.","A manual run of the monthly report, with three emails and Excel files."
+grants,open,1,קליטת האישור של מנהל האזור מתוך מייל חוזר.,Reading the regional manager's approval from a reply email.
+grants,open,2,ההפעלה החודשית המתוזמנת עוד לא הופעלה.,The monthly schedule is not switched on yet.
+loanbot,step,1,הלקוח כותב לבוט בטלגרם.,The customer writes to the bot in Telegram.
+loanbot,step,2,"המודל מחלץ סכום ותקופה, ומחזיר ערך ריק כשפרט חסר במקום לנחש.","The model extracts amount and term, and returns an empty value instead of guessing when something is missing."
+loanbot,step,3,קוד מאחד את הפרטים עם ההודעות הקודמות ובודק שהתקופה בין שנה ל-10 שנים.,Code merges the details with earlier messages and checks that the term is between 1 and 10 years.
+loanbot,step,4,"אם חסר פרט, הבוט שואל רק עליו.","If a detail is missing, the bot asks only for that."
+loanbot,step,5,"מייל עם כפתורי אישור ודחייה, ותשובה ללקוח לפי ההחלטה.","An email with approve and decline buttons, then a reply to the customer."
+loanbot,open,1,"בדיקה מתועדת מקצה לקצה, מההודעה ועד התשובה ללקוח.","A documented end-to-end test, from message to reply."
+factcheck,step,1,שאלה אחת או טענה אחת בכל פנייה.,One question or claim per request.
+factcheck,step,2,"חיפוש מקורות, עם העדפה למקור ראשוני, וגם ראיות סותרות.","Search for sources, preferring primary ones, and for contradicting evidence."
+factcheck,step,3,פתיחת המקור וקריאה של מה שכתוב בו.,Open the source and read what it says.
+factcheck,step,4,"תשובה קצרה: ממצא, קישור ופרט אחד שדורש בירור.","A short answer: finding, link, and one detail to clarify."
+factcheck,open,1,מדידת דיוק על טענות שהתשובה עליהן ידועה.,Measuring accuracy on claims with known answers.
+gcp,step,1,קובץ התוכן נשמר ב-bucket פרטי ב-Cloud Storage.,The content file is stored in a private Cloud Storage bucket.
+gcp,step,2,שירות Python ב-Cloud Run קורא אותו בכל בקשה.,A Python service on Cloud Run reads it on every request.
+gcp,step,3,"חשבון שירות ייעודי עם הרשאת קריאה בלבד, רק על ה-bucket הזה.",A dedicated service account with read-only access to that bucket alone.
+gcp,check,1,"עדכון הקובץ בלבד שינה את הדף בדפדפן, בלי פריסה מחדש.","Updating only the file changed the page in the browser, with no redeployment."
+portfolio,step,1,כל התוכן נמצא בקובצי CSV שאפשר לעדכן בלי לגעת בקוד.,All content is in CSV files that can be updated without touching code.
+portfolio,step,2,SQLite טוען אותם ובודק קשרים ואילוצים.,SQLite loads them and checks relations and constraints.
+portfolio,step,3,SQL מחשב את הדירוגים ואת ציון ההתאמה.,SQL calculates the ratings and the fit score.
+portfolio,step,4,"Python מציג את הסיפור, המפה והבדיקה בעברית ובאנגלית.","Python presents the story, the map and the fit check in Hebrew and English."
+portfolio,check,1,"בדיקות אוטומטיות לכללי הדירוג, לציון ההתאמה ולכניסת מבקרים במקביל.","Automated tests for the rating rules, the fit score and simultaneous visitors."
